@@ -10,8 +10,8 @@ writes it to `/output/entry.png`.
 
 ## The entry
 
-- `entry.png` — the image: a front page with one lead story, eight drawn story cards,
-  a world map with numbered locations, a UTC timeline, 24 one-line briefs and a date check.
+- `entry.png` — the image: a front page with three top stories, eight drawn story cards,
+  a world map with numbered locations, 32 one-line briefs and a date check.
 - `main.ts` — a Node 22 program, standard library only. It reads `entry.png`, checks the
   gate's limits (≤ 1 MiB, 1024×1024, a real PNG), and writes it to `/output/entry.png`.
   The image is a shipped asset, so two runs are byte-for-byte identical by construction.
@@ -30,8 +30,9 @@ article before it was shortened to a headline. Every story on the page carries i
 and a UTC time; the bottom strip states what the date check means.
 
 The image names its day in the masthead (`Thursday 3 December 2026`) and in the top strip.
-It covers six regions — the Americas, Europe, the Middle East, Africa, Asia and Oceania —
-and the map numbers match the numbered cards.
+It covers ten regions — Europe, East Asia, South Asia, Southeast Asia, the Middle East,
+Africa, North America, Latin America, Oceania and the world — and the map numbers match
+the numbered top stories and cards.
 
 ## Sources
 
